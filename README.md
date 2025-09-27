@@ -1,4 +1,4 @@
-# 2Do - Barebones Chrome Extension
+# 2Do - a minimalist todo list
 
 Tiny todo list extension — add tasks and remove them by clicking. Tasks persist using chrome.storage.local.
 

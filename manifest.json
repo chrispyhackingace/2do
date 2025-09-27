@@ -3,6 +3,11 @@
   "name": "2Do",
   "version": "0.1",
   "description": "A tiny todo list — add and remove tasks.",
+  "icons": {
+    "16": "icons/low.png",
+    "48": "icons/mid.png",
+    "128": "icons/high.png"
+  },
   "permissions": ["storage"],
   "action": {
     "default_popup": "popup.html",
